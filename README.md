@@ -1,9 +1,7 @@
 # probabilistic-record-linkage-elections
 R implementation of probabilistic record linkage for Italian European Election data from 2014 and 2019, using string standardisation, Levenshtein distance and the Fellegi-Sunter model with EM estimation.
 
-# Record linkage of party lists, European elections 2014 and 2019
-
-Personal project in R on matching entities across two datasets without a common identifier.
+Personal project on matching entities across two datasets without a common identifier.
 
 ## Problem
 The Key variables used to propose the linakge do not present the exact same modalities in the two dataset. For example, the Italian party lists change names between elections, so the same party appears under
